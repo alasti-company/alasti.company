@@ -1,0 +1,21 @@
+index.html
+  s_520870e5768f90::t_baeb0eabed490f 41,49,79-85
+src/style.css
+  s_520870e5768f90::t_baeb0eabed490f 68-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "ccab6baac34a01bfbfc6723b587968ca3f86b9f5",
+  "prompts": {},
+  "sessions": {
+    "s_520870e5768f90": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a230c0-8ea4-79d3-ad47-435d7410c922",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Kourosh Alasti <coding@kouroshalasti.com>"
+    }
+  }
+}
