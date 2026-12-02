@@ -1,0 +1,19 @@
+index.html
+  s_317982e09d7309::t_d971d02f2fda26 79-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "b2167568347c0c675d2a0c7c951c0e86550ea28f",
+  "prompts": {},
+  "sessions": {
+    "s_317982e09d7309": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23441-7779-7fb1-a2fd-24b24e45fc7d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Kourosh Alasti <coding@kouroshalasti.com>"
+    }
+  }
+}
